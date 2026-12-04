@@ -1,0 +1,7 @@
+model,split,imgsz,TTA,Precision,Recall,mAP50,mAP50-95
+stage1,val,640,False,0.6961,0.7712,0.7821,0.4494
+stage2,val,640,False,0.6753,0.7785,0.7779,0.4526
+stage2_TTA,val,640,True,0.697,0.756,0.7825,0.4586
+stage1,test,640,False,0.7284,0.7819,0.8046,0.4612
+stage2,test,640,False,0.7168,0.7796,0.8007,0.4606
+stage2_TTA,test,640,True,0.7062,0.7808,0.8002,0.4652
